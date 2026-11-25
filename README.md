@@ -1,6 +1,8 @@
 <!-- SPDX-FileCopyrightText: 2026 Spencer Fricke spencer@lunarg.com -->
 <!-- SPDX-License-Identifier: MIT -->
 
+⚠️⚠️⚠️ **WARNING** - while driver testing is being **actively** improved please use the latest drivers when working with shader abort. The goal is by February 2027 SDK time, we will be confident in all drivers in the wild.
+
 # ShaderAbortTools
 
 Small, "copy-into-your-project" style C helpers for working with `VK_KHR_shader_abort` (`SPV_KHR_abort`).
